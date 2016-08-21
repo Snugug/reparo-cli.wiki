@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/snugug/reparo-cli/wiki/labels.png?d2f5f53a-3b66-4a4b-8172-9edddf890f33)](https://github.com/snugug/reparo-cli/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/snugug/reparo-cli/wiki/labels.png?bd350382-7e66-4c34-aa90-e70f5638030d)](https://github.com/snugug/reparo-cli/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
